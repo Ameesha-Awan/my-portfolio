@@ -1,21 +1,22 @@
 "use client";
+import { University } from "lucide-react";
 import React from "react";
 
 const ResumePage = () => {
   const education = [
     {
-      title: "Bachelor in Computer Science",
-      school: "COMSATS University Islamabad",
-      year: "2021 - 2025",
+      title: "Bachelor in Software Engineering",
+      school: "Superior university of Lahore",
+      year: "2023 - Present",
       description:
-        "Currently pursuing a Bachelor's degree focusing on Software Engineering, Artificial Intelligence, and Web Development.",
+        "Currently pursuing a Bachelor's degree focusing on Software Engineering",
     },
     {
-      title: "Intermediate in Computer Science",
-      school: "Punjab Group of Colleges",
+      title: "Intermediate",
+      school: "Government ayesha post graduate college Lahore",
       year: "2019 - 2021",
       description:
-        "Completed with distinction, specializing in Computer Science and Mathematics.",
+        "Completed with distinction, majoring in Pre-medical subjects including biology, Physics, and Chemistry.",
     },
   ];
 

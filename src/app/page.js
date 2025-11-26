@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import Sidebar from "./components/sidebar";
+// Sidebar is now provided by `src/app/layout.js` — don't import it here
 import {
   FaLaptopCode,
   FaRobot,
@@ -48,13 +48,8 @@ export default function HomePage() {
 
   return (
     <div className="flex flex-col lg:flex-row min-h-screen bg-gray-50">
-      {/* Sidebar */}
-      <div className="w-full lg:w-72 flex-shrink-0">
-        <Sidebar />
-      </div>
-
-      {/* Main Content */}
-      <main className="flex-1 overflow-y-auto bg-gradient-to-br from-blue-50 via-white to-blue-100 text-gray-800">
+      {/* Main Content (layout provides the Sidebar) */}
+      <div className="flex-1 overflow-y-auto bg-gradient-to-br from-blue-50 via-white to-blue-100 text-gray-800">
         {/* Hero Section */}
         <section className="relative flex flex-col justify-center items-center text-center h-[90vh] px-6 overflow-hidden">
           {/* Background */}
@@ -228,7 +223,7 @@ export default function HomePage() {
         <footer className="py-8 text-center text-gray-500 text-sm bg-white">
           © 2025 Ameesha Batool | Crafted with ❤️ using Next.js
         </footer>
-      </main>
+      </div>
     </div>
   );
 }

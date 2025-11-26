@@ -25,7 +25,7 @@ export default function ContactPage() {
   };
 
   return (
-    <section className="min-h-screen bg-gradient-to-br from-blue-50 to-white px-4 sm:px-8 md:px-12 lg:px-16 py-16 lg:ml-72 transition-all">
+    <section className="min-h-screen bg-gradient-to-br from-blue-50 to-white px-4 sm:px-8 md:px-12 lg:px-16 py-16 transition-all">
       {/* Header */}
       <div className="text-center mb-12">
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-800 mb-3">

@@ -13,7 +13,7 @@ import {
 import Link from "next/link";
 
 const navLinks = [
-  { icon: <FaHome />, text: "Home", href: "/home" },
+  { icon: <FaHome />, text: "Home", href: "/" },
   { icon: <FaUser />, text: "About", href: "/about" },
   { icon: <FaFolderOpen />, text: "Projects", href: "/projects" },
   { icon: <FaFileAlt />, text: "Resume", href: "/resume" },

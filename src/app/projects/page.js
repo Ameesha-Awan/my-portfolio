@@ -19,11 +19,18 @@ function ProjectCard({ title, category, description, github }) {
               ? "bg-blue-100 text-blue-700"
               : category === "Flutter"
               ? "bg-purple-100 text-purple-700"
-              : "bg-green-100 text-green-700"
+              : category === "AI/ML"
+              ? "bg-green-100 text-green-700"
+              : category === "Networking"
+              ? "bg-yellow-100 text-yellow-700"
+              : category === "Database"
+              ? "bg-orange-100 text-orange-700"
+              : "bg-gray-100 text-gray-700"
           }`}
         >
           {category}
         </span>
+
         {github && (
           <a
             href={github}
@@ -35,6 +42,7 @@ function ProjectCard({ title, category, description, github }) {
           </a>
         )}
       </div>
+
       <h3 className="text-xl font-semibold text-gray-900 mb-2">{title}</h3>
       <p className="text-gray-600 text-[15px] leading-relaxed">{description}</p>
     </motion.div>
@@ -43,58 +51,85 @@ function ProjectCard({ title, category, description, github }) {
 
 export default function ProjectsPage() {
   const projects = [
-    // 🌐 Web Development Projects
+    // 🌐 WEB DEVELOPMENT PROJECTS
     {
       title: "Growvy Website",
       category: "Web",
       description:
-        "Designed and developed a modern business web application using Next.js and Tailwind CSS. Focused on elegant UI, responsive design, and smooth user navigation.",
+        "Designed and developed a modern business web application using Next.js and Tailwind CSS. Focused on elegant UI, responsive design, page transitions, and smooth navigation.",
       github: "https://github.com/Ameesha-Awan",
     },
     {
       title: "Real Estate Website",
       category: "Web",
       description:
-        "Built a property listing platform integrated with Strapi backend. Implemented dynamic routing, property detail pages, and API-based data handling.",
+        "Built a dynamic property listing platform using Next.js and Strapi. Created an admin panel, property detail pages, and API-based content management with database integration.",
       github: "https://github.com/Ameesha-Awan",
     },
     {
       title: "Netflix Clone",
       category: "Web",
       description:
-        "Developed a Netflix UI clone using HTML, CSS, and JavaScript. Focused on responsive design and smooth scrolling experience.",
+        "Developed a responsive Netflix UI clone using HTML, CSS, and JavaScript. Includes interactive navigation, layout replication, and responsive design.",
       github: "https://github.com/Ameesha-Awan",
     },
 
+    // 🗄️ DATABASE / SQL PROJECTS
+    {
+      title: "School Management System",
+      category: "Database",
+      description:
+        "Designed and implemented database schemas (SQL) for managing students, teachers, attendance, and courses as an academic project at Superior University.",
+      github: "https://github.com/Ameesha-Awan",
+    },
+
+    // 🖥️ C++ PROJECTS
+    {
+      title: "Customer & Contact Management System",
+      category: "C++",
+      description:
+        "Developed C++ applications for customer record handling and contact management. Implemented FIFO scheduling algorithm and file handling.",
+      github: "https://github.com/Ameesha-Awan",
+    },
+
+    // 🌐 Networking (Cisco Packet Tracer)
+    {
+      title: "Company Network System",
+      category: "Networking",
+      description:
+        "Designed and simulated a complete enterprise network using Cisco Packet Tracer. Configured VLANs, Inter-VLAN routing, EIGRP, DHCP, DNS, and STP.",
+      github: "",
+    },
+
     // 📱 Flutter Projects
-    {
-      title: "Flutter Calculator App",
-      category: "Flutter",
-      description:
-        "Created a responsive calculator app with Flutter, showcasing strong grasp of widget structure, state management, and material design principles.",
-      github: "https://github.com/Ameesha-Awan",
-    },
-    {
-      title: "Travel Booking App UI",
-      category: "Flutter",
-      description:
-        "Designed a beautiful travel app UI with multiple screens, tab navigation, and animations for enhanced UX using Flutter and Dart.",
-      github: "https://github.com/Ameesha-Awan",
-    },
+   {
+  title: "Flutter Calculator App",
+  category: "Flutter",
+  description:
+    "Created a professional and responsive calculator UI using Flutter and Dart. Demonstrates state management, widget structure, and component styling.",
+  github: "https://github.com/Ameesha-Awan",
+},
+{
+  title: "Galaxy Music App Player",
+  category: "Flutter",
+  description:
+    "Developed a music player app named Galaxy using Flutter and Firebase. Features include playlists, album & artist screens, now playing interface, and smooth animations.",
+  github: "https://github.com/Ameesha-Awan",
+},
 
     // 🤖 AI / ML Projects
     {
       title: "Cats vs Dogs Image Classifier",
       category: "AI/ML",
       description:
-        "Trained an image classification model using Logistic Regression and SVM on Kaggle dataset to differentiate between cats and dogs.",
+        "Built an ML model using Logistic Regression and SVM to classify images as cats or dogs. Worked with datasets, preprocessing, and model evaluation.",
       github: "https://github.com/Ameesha-Awan",
     },
     {
       title: "Student Performance Predictor",
       category: "AI/ML",
       description:
-        "Built a basic ML model in Python to predict student performance using scikit-learn and pandas. Applied logistic regression and visualization techniques.",
+        "Developed a machine learning model using scikit-learn to predict student performance based on dataset features. Applied logistic regression and visualization.",
       github: "https://github.com/Ameesha-Awan",
     },
   ];
@@ -112,8 +147,10 @@ export default function ProjectsPage() {
           My <span className="text-blue-600">Projects</span>
         </h1>
         <p className="text-gray-600 text-lg max-w-3xl mx-auto leading-relaxed">
-          A collection of my work in <b>Web Development</b>, <b>Flutter</b>, and <b>AI/ML</b>.  
-          Each project reflects my passion for problem-solving, design, and innovation.
+          A collection of my work in <b>Web Development</b>, <b>Flutter</b>,{" "}
+          <b>C++</b>, <b>Database Systems</b>, <b>Networking</b>, and{" "}
+          <b>AI/ML</b>.  
+          Every project reflects strong problem-solving and real-world implementation.
         </p>
       </motion.div>
 
